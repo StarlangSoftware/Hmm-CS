@@ -3,13 +3,16 @@
     <PropertyGroup>
         <PackageId>NlpToolkit-Hmm</PackageId>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-        <PackageVersion>1.0.4</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.5</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-DataStructure" Version="1.0.6" />
-      <PackageReference Include="NlpToolkit-Math" Version="1.0.8" />
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+      <PackageReference Include="NlpToolkit-DataStructure" Version="1.0.7" />
+      <PackageReference Include="NlpToolkit-Math" Version="1.0.10" />
     </ItemGroup>
 
 </Project>
